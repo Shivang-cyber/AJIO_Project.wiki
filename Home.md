@@ -1,2 +1,2 @@
 Welcome to the AJIO_Project wiki!
-![](https://www.pexels.com/video/silhouette-of-mountains-at-sunset-1722697/)
+![](https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885__480.jpg/)
